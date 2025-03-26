@@ -1,0 +1,3 @@
+Welcome to Fusion and Plasma Dynamics!
+
+Plasma is widely used in various fields such as nuclear fusion energy, semiconductor manufacturing, medical or environmental applications. Especially, nuclear fusion is an ultimate energy source, which is clean and safe. This laboratory studies plasma dynamics, e.g., instability and turbulence, and plasma engineering for fusion energy and also for other applications in various fields.
